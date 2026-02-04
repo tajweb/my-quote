@@ -22,7 +22,7 @@ A minimalist Chrome extension that displays inspiring quotes when you open a new
 
 ```
 ┌─────────────────────────────────────────┐
-│                                      ⚙️  │
+│                                      ⚙️ │
 │                                         │
 │                                         │
 │    The best time to plant a tree was    │
